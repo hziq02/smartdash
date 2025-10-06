@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "iot-co2-monitor",
+          "appId": "1:70029138369:android:e256511515eadb9cb83740",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "iot-co2-monitor",
+          "configurations": {
+            "android": "1:70029138369:android:e256511515eadb9cb83740",
+            "ios": "1:70029138369:ios:fd45b7a9cf20e68bb83740",
+            "macos": "1:70029138369:ios:fd45b7a9cf20e68bb83740",
+            "web": "1:70029138369:web:7ff1e54902ec9c02b83740",
+            "windows": "1:70029138369:web:0e9a3ba1fa53aca8b83740"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "70029138369",
+    "firebase_url": "https://iot-co2-monitor-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "iot-co2-monitor",
+    "storage_bucket": "iot-co2-monitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70029138369:android:e256511515eadb9cb83740",
+        "android_client_info": {
+          "package_name": "com.example.smartdash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMPH-9jXS67GhBZCzZpYF2P3Sh4PmMxg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70029138369:android:aeb599c7b751c189b83740",
+        "android_client_info": {
+          "package_name": "com.example.smartdash2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMPH-9jXS67GhBZCzZpYF2P3Sh4PmMxg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70029138369:android:b20c4dd0d8045e3ab83740",
+        "android_client_info": {
+          "package_name": "com.example.smartdash4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMPH-9jXS67GhBZCzZpYF2P3Sh4PmMxg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
